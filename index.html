@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Wudineh Lakew — Information Systems student and aspiring web developer at Wollo University.">
+  <meta name="theme-color" content="#10251d">
+  <title>Wudineh Lakew | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5: responsive grid, navbar, buttons and modal -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Tailwind CSS utilities. Preflight is disabled to avoid conflicts with Bootstrap. -->
+  <script>tailwind = { config: { corePlugins: { preflight: false }, theme: { extend: { colors: { forest: '#153d2d', lime: '#c7f36b' } } } } };</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-nav" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Wudineh<span class="brand-dot">.</span> Lakew</a>
+      <div class="d-flex align-items-center gap-2 order-lg-2">
+        <button class="btn theme-toggle" id="themeBtn" type="button" aria-label="Switch to dark theme" title="Toggle theme"><span aria-hidden="true">☾</span></button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      </div>
+      <div class="collapse navbar-collapse order-lg-1" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7 order-2 order-lg-1">
+            <p class="eyebrow"><span class="status-dot"></span> INFORMATION SYSTEMS STUDENT</p>
+            <p class="hello mb-2" id="greeting">Hello, welcome!</p>
+            <h1 class="hero-title">I'm <span>Wudineh<br class="d-none d-md-block"> Lakew //  id no - 2020/17</span></h1>
+            <p class="hero-copy">I’m a 3rd-year Information Systems student at Wollo University. I enjoy solving problems with code and building simple, clean and useful websites.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a class="btn btn-lime btn-lg" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-outline-light btn-lg" href="#contact">Get in touch</a>
+            </div>
+            <div class="hero-meta d-flex flex-wrap gap-4 mt-5">
+              <span><strong>01</strong> Curious learner</span><span><strong>02</strong> Future developer</span>
+            </div>
+          </div>
+          <div class="col-lg-5 order-1 order-lg-2 text-center">
+            <div class="portrait-wrap mx-auto">
+              <div class="portrait-orbit"></div>
+              <img class="portrait" src="assets/images/avatar.jpg" alt="Portrait of Wudineh Lakew" width="360" height="360">
+              <span class="portrait-note">Building ideas<br>with technology ✳</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-cue d-none d-md-inline-flex">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section id="about" class="section-pad">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">A LITTLE INTRODUCTION</p><h2>About <span>me</span></h2></div>
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-7"><p class="about-lead">A student who loves technology, thoughtful design and turning ideas into practical digital experiences.</p>
+            <p class="body-copy">I study at Kombolcha Institute of Technology, College of Informatics, Wollo University. I enjoy solving problems with code and continuously learning web technologies. I’m interested in web development, databases, reading and football.</p>
+          </div>
+          <div class="col-lg-5"><div class="info-panel"><div><span>UNIVERSITY</span><strong>Wollo University</strong></div><div><span>INSTITUTE</span><strong>Kombolcha Institute of Technology</strong></div><div><span>FIELD OF STUDY</span><strong>Information Systems</strong></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section-pad section-tint">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">WHAT I'M LEARNING</p><h2>Skills & <span>strengths</span></h2></div>
+        <div class="row g-4">
+          <div class="col-lg-7"><div class="content-panel h-100"><h3 class="panel-title">Technical skills</h3>
+            <div class="skill-row"><div><span>HTML5</span><span>85%</span></div><div class="progress" role="progressbar" aria-label="HTML5 skill level" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar skill-fill" data-level="85"></div></div></div>
+            <div class="skill-row"><div><span>CSS3</span><span>75%</span></div><div class="progress" role="progressbar" aria-label="CSS3 skill level" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar skill-fill" data-level="75"></div></div></div>
+            <div class="skill-row"><div><span>JavaScript</span><span>65%</span></div><div class="progress" role="progressbar" aria-label="JavaScript skill level" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar skill-fill" data-level="65"></div></div></div>
+            <div class="skill-row mb-0"><div><span>Git & GitHub</span><span>60%</span></div><div class="progress" role="progressbar" aria-label="Git and GitHub skill level" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar skill-fill" data-level="60"></div></div></div>
+          </div></div>
+          <div class="col-lg-5"><div class="content-panel h-100"><h3 class="panel-title">Personal strengths</h3><div class="tag-cloud"><span>Teamwork</span><span>Communication</span><span>Time management</span><span>Problem solving</span><span>Curiosity</span><span>Continuous learning</span></div><p class="body-copy mt-4 mb-0">I value collaboration, consistency and learning by building.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section-pad">
+      <div class="container">
+        <div class="section-heading d-flex flex-wrap justify-content-between align-items-end gap-3"><div><p class="eyebrow">SELECTED WORK</p><h2>Featured <span>projects</span></h2></div><p class="body-copy mb-2">A few projects from my learning journey.</p></div>
+        <div class="project-filters d-flex flex-wrap gap-2 mb-4" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all" type="button" aria-pressed="true">All projects</button><button class="filter-btn" data-filter="web" type="button" aria-pressed="false">Web</button><button class="filter-btn" data-filter="data" type="button" aria-pressed="false">Database</button>
+        </div>
+        <div class="row g-4" id="projectGrid">
+          <div class="col-md-6 col-lg-4 project-item" data-type="web"><article class="project-card h-100"><div class="project-number">01 / WEB</div><div class="project-icon">✳</div><h3>Personal Website</h3><p class="project-stack">HTML · CSS · JavaScript</p><p class="body-copy">A personal portfolio to introduce my background, skills and selected work.</p><button class="text-link" type="button" data-bs-toggle="modal" data-bs-target="#projectModal" data-title="Personal Website" data-detail="A responsive portfolio website featuring a project filter, theme switcher, animated skill bars and contact form validation.">View details <span>↗</span></button></article></div>
+          <div class="col-md-6 col-lg-4 project-item" data-type="web"><article class="project-card h-100"><div class="project-number">02 / WEB</div><div class="project-icon">⌘</div><h3>KIT Student Portal</h3><p class="project-stack">Group project</p><p class="body-copy">A student-focused web project with course search and a contact page.</p><button class="text-link" type="button" data-bs-toggle="modal" data-bs-target="#projectModal" data-title="KIT Student Portal" data-detail="A group web project with a searchable course table and a validated contact form. My part: the course filter.">View details <span>↗</span></button></article></div>
+          <div class="col-md-6 col-lg-4 project-item" data-type="data"><article class="project-card h-100"><div class="project-number">03 / DATABASE</div><div class="project-icon">▤</div><h3>Library Database</h3><p class="project-stack">SQL</p><p class="body-copy">A relational database concept for managing books, members and loans.</p><button class="text-link" type="button" data-bs-toggle="modal" data-bs-target="#projectModal" data-title="Library Database" data-detail="A relational database design with books, members and loans, including sample queries. Update this description with your final implementation details.">View details <span>↗</span></button></article></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section-pad section-tint">
+      <div class="container"><div class="section-heading"><p class="eyebrow">MY LEARNING PATH</p><h2>Education & <span>journey</span></h2></div>
+        <div class="timeline"><article class="timeline-item"><span class="timeline-date">2023 — PRESENT</span><h3>BSc in Information Systems</h3><p>Wollo University · Kombolcha Institute of Technology</p></article><article class="timeline-item"><span class="timeline-date">PREVIOUS</span><h3>Preparatory School</h3><p>School name and completion details can be added here.</p></article></div>
+      </div>
+    </section>
+
+    <section id="achievements" class="section-pad"><div class="container"><div class="section-heading"><p class="eyebrow">MILESTONES</p><h2>Achievements & <span>activities</span></h2></div><div class="row g-3"><div class="col-md-6"><div class="achievement-card"><span>✦</span><div><h3>Learning milestones</h3><p>Add verified certificates, courses or awards here.</p></div></div></div><div class="col-md-6"><div class="achievement-card"><span>◎</span><div><h3>Campus involvement</h3><p>Add university clubs, volunteering or activities you have taken part in.</p></div></div></div></div></div></section>
+
+    <section id="contact" class="section-pad contact-section"><div class="container"><div class="row g-5"><div class="col-lg-5"><p class="eyebrow">LET'S CONNECT</p><h2 class="contact-title">Have an idea?<br><span>Let's talk.</span></h2><p class="contact-copy">Have a question, an opportunity or a project in mind? Send me a message.</p><div class="contact-detail"><span>EMAIL</span><a href="mailto:wudulakew00@gmail.com">wudulakew00@gmail.com</a></div><div class="contact-detail"><span>GITHUB</span><a href="https://github.com/Wudu217" target="_blank" rel="noopener noreferrer">github.com/Wudu217 ↗</a></div></div>
+          <div class="col-lg-7"><form id="contactForm" class="contact-form" novalidate><div class="mb-3"><label for="name" class="form-label">Your name</label><input class="form-control" id="name" name="name" autocomplete="name" required minlength="3"><div class="invalid-feedback">Please enter at least 3 characters.</div></div><div class="mb-3"><label for="email" class="form-label">Email address</label><input class="form-control" id="email" name="email" type="email" autocomplete="email" required><div class="invalid-feedback">Please enter a valid email address.</div></div><div class="mb-3"><label for="message" class="form-label">Message</label><textarea class="form-control" id="message" name="message" rows="5" required minlength="10"></textarea><div class="invalid-feedback">Please write at least 10 characters.</div></div><button class="btn btn-lime btn-lg" type="submit">Send email <span>↗</span></button><p class="form-note mt-3 mb-0" id="formStatus" role="status">Your email app will open with your message ready to send.</p></form></div>
+        </div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container d-flex flex-wrap justify-content-between gap-2"><span>© <span id="year"></span> Wudineh Lakew</span><span>Designed & built with curiosity. <a href="#home">Back to top ↑</a></span></div></footer>
+
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content project-modal"><div class="modal-header"><h2 class="modal-title fs-5" id="projectModalLabel">Project details</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body" id="projectModalText"></div></div></div></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
