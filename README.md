@@ -1,4 +1,5 @@
 # Wudineh Lakew — Personal Portfolio
+ID NO - 2020/17
 
 Responsive personal portfolio for Wudineh Lakew, an Information Systems student at Wollo University.
 
@@ -49,11 +50,6 @@ Wudineh-Portfolio-GitHub/
 
 ## Existing repository
 The uploaded project included this remote repository URL:
-https://github.com/Wudu217/Wudineh-Lakew-Personal-Website
+https://github.com/Wudu217/wudu-website
 
-If you already cloned that repository locally, copy these project files into its working directory, then run:
-```bash
-git add .
-git commit -m "Redesign portfolio with Bootstrap and Tailwind"
-git push origin main
-```
+
